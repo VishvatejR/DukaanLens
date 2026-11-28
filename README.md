@@ -10,4 +10,3 @@ Extract the ZIP, then open `index.html` in a modern browser. Internet access is 
 - Repayment simulator with reducing-balance EMI, income shock, existing obligations, reserves, monthly surplus and total interest.
 - Local human-review marker and JSON review download including the scenario.
 - Explicit simulated-data and unvalidated-model notices; external chart/map fallback.
-
