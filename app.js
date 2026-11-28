@@ -1,7 +1,3 @@
-/* ════════════════════════════════════════════════════════════════
-   DukaanLens · adapted from KiranaCredit AI (original authors in ORIGINAL_README.md)
-   Implements all 6 innovations from PS4C + 5 Core Innovations Doc
-   ════════════════════════════════════════════════════════════════ */
 
 // ═══════════════════════ ROUTING / NAV ═══════════════════════
 function showScreen(name) {
